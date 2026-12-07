@@ -127,7 +127,7 @@ The simulation illustrates:
 - Interaction of the wave packet with the potential barrier.
 - Partial reflection of the incident wave packet.
 - Transmission through the classically forbidden barrier due to quantum tunnelling.
-- 
+- **[View output](Quanta.mp4):** 
 
 ## 🚀 Possible Extensions
 
