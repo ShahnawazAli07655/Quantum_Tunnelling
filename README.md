@@ -36,10 +36,12 @@ $$
 The time evolution operator is approximated using the second-order split-operator method:
 
 $$
+
 \hat{U}(\Delta t)\approx
 e^{-i\hat{V}\Delta t/(2\hbar)}
 e^{-i\hat{T}\Delta t/\hbar}
 e^{-i\hat{V}\Delta t/(2\hbar)}
+
 $$
 
 The Fourier transform is used to evaluate the kinetic energy evolution efficiently in momentum space.
@@ -112,7 +114,7 @@ cd Quantum-Tunnelling
 Run the simulation:
 
 ```bash
-python quantum_tunnelling.py
+python Gaussian_Q.py
 ```
 
 The animation window will display the time evolution of the electron probability density and the rectangular potential barrier.
