@@ -61,7 +61,7 @@ The Fourier transform is used to evaluate the kinetic energy evolution efficient
 | Gaussian width parameter | 2.5 nm |
 | Total simulated time | 60 fs |
 
-Since the initial kinetic energy is lower than the barrier height ($E<V_0$), the simulation demonstrates quantum tunnelling.
+Since the initial kinetic energy is lower than the barrier height ($$E<V_0$$), the simulation demonstrates quantum tunnelling.
 
 ## 🔬 Numerical Method
 
@@ -127,8 +127,8 @@ The simulation illustrates:
 - Interaction of the wave packet with the potential barrier.
 - Partial reflection of the incident wave packet.
 - Transmission through the classically forbidden barrier due to quantum tunnelling.
-- ![Output](Quanta.mp4)
-- **[View output](Quanta.mp4)** 
+-  ![Snap of the output](QT.png)
+- **[View simulation](Quanta.mp4)** 
 
 ## 🚀 Possible Extensions
 
